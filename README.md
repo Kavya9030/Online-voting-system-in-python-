@@ -52,10 +52,10 @@ for candidate, count in votes.items():
     print(f"{candidate}: {count} vote(s)")
 
 winner = max(votes, key=votes.get)
-print(f"\nWinner: {winner}")
+print(f"\nWinner: {winner}"
 
 
-sample input:-
+SAMPLE INPUT:-
 ===== ONLINE VOTING SYSTEM =====
 
 Enter Voter ID (or type 'exit' to finish): 101
@@ -77,7 +77,7 @@ Enter your choice (1-3): 1
 Enter Voter ID (or type 'exit' to finish): exit
 
 
-sample output:-
+SAMPLE OUTPUT:-
 Vote cast successfully!
 Vote cast successfully!
 
