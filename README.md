@@ -4,6 +4,8 @@ The Online Voting System is a Python application that allows users to cast votes
 
 
 # Online Voting System
+
+
 CODE:-
 candidates = {
     "1": "Alice",
