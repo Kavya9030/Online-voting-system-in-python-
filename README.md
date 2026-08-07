@@ -1,8 +1,10 @@
 Online-voting-system-in-python-
 The Online Voting System is a Python application that allows users to cast votes for their preferred candidate using a unique voter ID. It prevents duplicate voting, records votes securely, displays the final vote count, and announces the winner. This project demonstrates the use of dictionaries, lists, loops, conditional statements.
-CODE:-
-# Online Voting System
 
+
+
+# Online Voting System
+CODE:-
 candidates = {
     "1": "Alice",
     "2": "Bob",
@@ -49,6 +51,8 @@ for candidate, count in votes.items():
 
 winner = max(votes, key=votes.get)
 print(f"\nWinner: {winner}")
+
+
 sample input:-
 ===== ONLINE VOTING SYSTEM =====
 
@@ -69,6 +73,8 @@ Candidates:
 Enter your choice (1-3): 1
 
 Enter Voter ID (or type 'exit' to finish): exit
+
+
 sample output:-
 Vote cast successfully!
 Vote cast successfully!
@@ -79,6 +85,8 @@ Bob: 1 vote(s)
 Charlie: 0 vote(s)
 
 Winner: Alice
+
+
 FEATURES:-
 *User-friendly command-line interface.
 *Multiple candidates.
